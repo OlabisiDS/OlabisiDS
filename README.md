@@ -1,11 +1,11 @@
-### Hey 👋, I'm Olabisi
+# Hey 👋, I'm Olabisi
 
-**AI Evaluation Specialist | Full-Stack & ML Developer | Technical Researcher**
+**Data Scientist & Machine Learning Developer | AI Evaluation & Research Specialist | Web Prototyping**
 
-I build production web applications and machine learning pipelines while auditing LLM outputs and datasets for factual accuracy, reasoning clarity, and strict guideline adherence.
+I build predictive machine learning models, audit LLM and multimodal outputs against strict rubrics, and prototype data-driven web applications and automated workflows.
 
-- **AI Evaluation & Data:** 1,200+ rubric-based model evaluations sustained at a 98%+ accuracy rating, hallucination detection, and structured rationale synthesis.
-- **Full-Stack & Web3:** Building responsive web apps with **Next.js**, **React**, **TypeScript**, **Supabase**, and **Vercel**.
-- **Machine Learning & Data:** Text classification and regression models in **Python**, **Scikit-Learn**, **Random Forest**, **XGBoost**, and **SQL**.
+- **Data Science & Machine Learning:** Building classification and regression pipelines in Python using Pandas, NumPy, Scikit-Learn, Random Forest, XGBoost, and SQL—covering data cleaning, feature engineering, model validation, and error analysis.
+- **AI Evaluation & Research:** Evaluating LLM and multimodal responses for accuracy, reasoning quality, and guideline adherence, writing evidence-based rationales, completing egocentric video capture and temporal annotation, and authoring technical research briefs on zero-knowledge proofs and protocol infrastructure.
+- **Web Prototyping & Automation:** Building and deploying interactive web applications and automated workflows using Next.js, React, TypeScript, Supabase, Vercel, Airtable, Zapier, and Make.
 
 > *"The beautiful thing about learning is that nobody can take it away from you."* — B.B. King
